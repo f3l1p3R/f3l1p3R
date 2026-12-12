@@ -42,6 +42,7 @@ CRASH.  monitor1
 ```
 >office
 ```
+❎FAX
 ♻️✅©UNO {servo,ds,16x2}
 ✅access point{
 10.0.0.199 
