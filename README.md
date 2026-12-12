@@ -20,7 +20,6 @@
 >setup
  FAITH ✅
  PATIENCE...✅
- SPACE FROM MY SON LEARN ... ✅
 
 ```
 
@@ -31,28 +30,31 @@ RAM 10gb, last test feb/26
 `
 }. 
 CRASH.  monitor1
-❎headset/✅toslink5.1/
+✅headset/❎toslink5.1/
 ✅nice table
 ✅1chair still only from Rocha's president
 ❎ergonomia chair with keyboard's table
 ❎2chair
 ✅ lúmens sens
-❎Eletric structure {no-break,balance energy}
+❎Eletric structure {no-break,still'nt balance energy}
 
 
 ```
 >office
 ```
 ♻️✅©UNO {servo,ds,16x2}
-❎access point{wom}
-✅ip-cam set {
+✅access point{
+10.0.0.199 
+}
+❎LOG-EVENTip-cam set {
 //- event on 22/05/2026 :(
 SN:
 
 }
 ❎keyboard draw
 ❎printer-3d {///somado.mães.filho}
-❎printer-cnc
+❎printer-cnc WAITING NEMA-17
 ✅ alexa assistent
+✅MIDI
 
 ```
